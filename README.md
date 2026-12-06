@@ -3,6 +3,9 @@ Pokémon Explorer is an application that uses Neo4j to model each starter Pokém
 
 The app uses React and Vite for the frontend, Express for the API, and Neo4j for the graph database.
 
+![Pokédex example](frontend/public/Example1.png)
+![Pokédex example 2](frontend/public/Example2.png)
+
 ## Background
 If you're not familiar with Pokémon, these are essentially fictional creatures that live alongside humans. There are over 1,000 Pokémons across different regions but for this project specifically, I am just focusing on the starter Pokémons from Generations 1-9 and their evolutions. 
 
