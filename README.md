@@ -1,4 +1,4 @@
-# Pokédex - Pokemon Explorer
+# Pokédex - Pokémon Explorer
 Pokémon Explorer is an application that uses Neo4j to model each starter Pokémon and their evolutions across Generations 1-9. The explorer lets you search by name, filter by type, and open a Pokémon card to see its region, moves, and evolution line.
 
 The app uses React and Vite for the frontend, Express for the API, and Neo4j for the graph database.
